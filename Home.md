@@ -10,8 +10,8 @@
 
 # User-Centered Design Artifacts
 
-* [Personas and Scenarios](personas/)
-* [Sketches and Diagrams](sketches/)
+* [Personas and Scenarios](Personas and Scenarios/)
+* [Sketches and Diagrams](Sketches and Diagrams/)
 * [Wireframes](#) - Coming Soon
 * [Prototype](#) - Coming Soon
 
