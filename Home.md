@@ -4,7 +4,7 @@
 
 ## UX Team Members
 
-* **[Kyle Mullen](https://github.com/ChicoState/ux-KyleMullen123/tree/main)** - !!!List of Person B's primary contributions!!!
+* **[Kyle Mullen](https://github.com/ChicoState/ux-KyleMullen123/tree/main)** - Analysis and evaluations, wireframes
 * **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[!!!Person D name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
