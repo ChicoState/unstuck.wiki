@@ -22,7 +22,7 @@
 
 !!!Put phase I Executive Summary here!!!
 
-[Full phase I report](Phase 1/)
+[Full phase I report](phaseI/)
 
 # Phase II: Refining interaction and designing wireframes
 
