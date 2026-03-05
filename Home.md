@@ -1,6 +1,6 @@
 # Unstuck
 
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+Unstuck is an app to let mechanics connect to other users in keeping track of request maintenance for their cars, knowing where to look to see what the problem is in their car, allowing the users to know which mechanic will be good to fix their problems, and creating a memorable experience within the app. In doing these things for the user, Unstuck will help them with their car needs and what mechanic will be best suited for the user. 
 
 ## UX Team Members
 
