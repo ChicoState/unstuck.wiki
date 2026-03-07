@@ -4,7 +4,7 @@ Unstuck is an app to let mechanics connect to other users in keeping track of re
 
 ## UX Team Members
 
-* **[Kyle Mullen](https://github.com/ChicoState/ux-KyleMullen123/tree/main)** - Analysis and evaluations, wireframes
+* **[Kyle Mullen](https://github.com/ChicoState/ux-KyleMullen123/tree/main)** - Phase 1 Method's summary, Analysis and evaluations, wireframes
 * **[Nhat Anh Nguyen](https://github.com/ChicoState/ux-usuaOSilver/tree/main)** - Phase 1 Executive Summary & Intro, wireframes, main userflow
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 * **[!!!Person D name!!!](!!!URL to Person D's published UX journal!!!)** - !!!List of Person D's primary contributions!!!
