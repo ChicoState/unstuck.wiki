@@ -6,7 +6,11 @@
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+When we were researching for Unstuck, We performed different research methods to give us a better idea about what do other applications used in their apps and what can we do to improve them. The first part of the research was the competitive analysis, where we took a look at different apps and noted what strengths they had for their apps and what can we do to improve these issues so we can be able to compete with them. The UX team selected five competitors, with each having their own features for the app. Each of these competitors were evaluated by the following categories: Strengths, Weaknesses, Price, and Quality. The additional category that we look at was the features, which did help with the overall analysis of the products. 
+
+Another research method that we used was heuristic evaluation. Our team chose only one competitor that was performed on and we took a little bit more depth in looking at. In doing the heuristic evaluation, we saw how the app was controlled, how it looks, how much freedom does the user have when asking for car requests, and how much does the app prevent refunds. "Uplook" was the app we chose to evaluate, as it was the one that was very similar to our design of the app and it was well developed for the user. "Uplook" has been evaluated, and it was given a score between 1-10 in these categories that we were look at like: Visibility of System Status, Match between Systems, User control and freedom, Consistency and standards, Error prevention, Recognition rather than recall, Flexibility and efficiency of use, Aesthetic and minimalist design, Help users recognize, diagnose, and recover from errors, and Help and documentation. These categories were the notes that were taken on in each areas to see what were its strengths and weaknesses.
+
+With the creations of Personas, the UX users gained an understanding in how the users should interact with the Unstuck app. We created some users and gave them detailed backstories and goals. For each of these personas, the UX team created situations in which the individual would use or need to use Unstuck or a similar app.  
 
 ## Findings
 
