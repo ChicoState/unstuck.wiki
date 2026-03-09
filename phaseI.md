@@ -17,7 +17,7 @@ With the creations of Personas, the UX users gained an understanding in how the 
 
 With through competitive analysis, the UX team found that the demographic of other individuals who want to use our product would be very broad. The people who are most interested in using the Unstuck app would include mechanics who want to become freelance and those who don't want to spend too much money on having their car fixed. Analyzing other apps, similar apps also revealed the possibility of users wanting to become freelance mechanics.
 
-
+The heuristic evaluation of Uplook revealed several usability issues that would impact user trust and satisfaction. The platform scored poorly in User Control and Freedom (4/10) and Error Prevention (3/10), where users had difficulty canceling subscriptions, were auto-enrolled without confirmation, and had no way to undo actions or dispute charges. Visibility of System Status (6/10) showed that the app did not communicate wait times or expert availability to users. Aesthetic and Minimalist Design (5/10) revealed that aggressive upselling cluttered the interface and made it harder for users to find core features. The evaluation found that Uplook prioritized subscription retention over user experience, creating problems around pricing transparency and user control. These findings helped the team identify key design priorities for Unstuck that are transparent pricing, easy exits, and an interface focused on solving user problems rather than pushing subscriptions.
 
 
 ## Conclusions
