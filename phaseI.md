@@ -15,7 +15,10 @@ With the creations of Personas, the UX users gained an understanding in how the 
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+With through competitive analysis, the UX team found that the demographic of other individuals who want to use our product would be very broad. The people who are most interested in using the Unstuck app would include mechanics who want to become freelance and those who don't want to spend too much money on having their car fixed. Analyzing other apps, similar apps also revealed the possibility of users wanting to become freelance mechanics.
+
+
+
 
 ## Conclusions
 
