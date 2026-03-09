@@ -20,7 +20,35 @@ Unstuck is an app to let mechanics connect to other users in keeping track of re
 
 **Executive Summary**
 
-!!!Put phase I Executive Summary here!!!
+Competitive Analysis:
+
+- Critical gap identified: users must choose between unreliable free advice or expensive subscription-based consultations
+- No existing solution offers transparent pricing, quality tracking, or flexible pay-per-use options
+
+Heuristic Evaluation:
+
+- Evaluated against Nielsen's 10 usability heuristics
+- Major weaknesses: forced subscriptions, poor user control, lack of transparency, difficult cancellation
+- Interface prioritizes upselling over problem-solving
+
+User Needs:
+
+- Paco (DIY enthusiast): Hits knowledge gaps mid-project when professional contacts unavailable
+- James (mechanic): Seeks supplemental income during downtime
+- Briella (non-professional): Needs cost transparency; fears being overcharged due to lack of automotive knowledge
+
+Design Recommendations:
+
+- Transparent upfront pricing with pay-per-question option (no forced subscriptions)
+- Photo-first workflow for faster, more accurate diagnosis
+- Solution success tracking with refund guarantee
+- Easy exits at every step
+- Clear wait time expectations and expert credentials visible upfront
+
+Initial Design:
+
+- 11-screen user flow
+- Interface prioritizes transparency, simplicity, and user control
 
 [Full phase I report](phaseI/)
 
