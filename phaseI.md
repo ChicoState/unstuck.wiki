@@ -3,7 +3,7 @@
 ## Introduction
 
 Unstuck addresses a critical problem that is the lack of accessible, trustworthy, and affordable automotive guidance for non-professionals. When warning lights appear or repair estimates seem high, most car owners lack the knowledge to make informed decisions. Existing solutions force users to choose between unreliable free advice or expensive professional consultations, leaving vulnerable populations at risk of being overcharged or making unsafe decisions.
-During Phase I, our team conducted competitive analysis of five platforms, performed heuristic evaluation of "Uplook" (scoring it across Nielsen's 10 usability heuristics), and developed three detailed personas with usage scenarios representing non-professionals, DIY enthusiasts, and professional mechanics. These research methods revealed critical gaps in existing solutions—poor transparency, forced subscriptions, and lack of quality tracking, which directly informed our initial interface sketches prioritizing cost transparency, user control, and refund guarantees.
+During Phase I, our team conducted competitive analysis of five platforms, performed heuristic evaluation of "Uplook", and developed three detailed personas with usage scenarios representing non-professionals, DIY enthusiasts, and professional mechanics. These research methods revealed critical gaps in existing solutions that is poor transparency, forced subscriptions, and lack of quality tracking, which directly informed our initial interface sketches prioritizing cost transparency, user control, and refund guarantees.
 
 ## Methods
 
