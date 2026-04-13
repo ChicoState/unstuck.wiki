@@ -12,7 +12,7 @@ Unstuck is an app to let mechanics connect to other users in keeping track of re
 
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](#) - Coming Soon
+* [Wireframes](wireframes/)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
