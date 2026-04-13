@@ -1,0 +1,1 @@
+The login and home page allows the user to nagivate to the dashboard where the user can enter their problem.
