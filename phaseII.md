@@ -14,7 +14,7 @@ In the 2nd phase, we used the cognitive walkthrough as our research method. Our 
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+The results of the cognitive walkthrough allowed the Unstuck UX team to understand what takes the users found difficult in completing a task, and it helped highlight some incomplete functionalities with the app. All of the evaluators were able to complete their tasks which made some tasks more difficult than others. We found that there were some tasks that matched the expectations of the app, as well as adding items to what services they were looking for. The cognitive walkthrough also revealed that the app was the ability to go to the dashboard and the home page, the backout button, and the return buttons to go back to the dashboard. It was also discovered that the questions were expected to have a functionality to make it where it was the least important to the most important to 'sort' their questions so they can see which is most important or not. Our research found that not having these details made it difficult for the user using the app.
 
 ## Conclusions
 
@@ -24,4 +24,4 @@ Based on this we recommend simplifying the navigation structure and providing cl
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+This research method, Cognitive Walkthrough, was not performed by professionals, but by other UX students who did not have experience in performing walkthroughs. At the time that the Cognitive Walkthrough, the set of our wireframe was done with could have been a complete set, they were missing some dialogue and overall could have been improved than they were.
