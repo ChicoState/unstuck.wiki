@@ -57,17 +57,34 @@ Initial Design:
 
 Interaction Refinement:
 
-- Focused on simplifying user flows based on Phase I findings
-- Reduced problems navigating key tasks such as login, problem submission, and navigation
-- Prioritized clarity, user control, and minimizing unnecessary steps
+- Focused on simplifying user flows based on Phase I data
+- Reduced problems navigating key tasks such as login, problem submission, and missing elements
+- Prioritized clarity, user control, and removing unnecessary steps
 
 Wireframe Development:
 
-- Created wireframes to visualize improved layouts
-- Emphasized intuitive navigation and consistent design patterns
-- Structured screens to support a clear, step-by-step problem submission process
+- Created wireframes to visualize new layouts
+- Added design functionality like entering credentials and expert feedback
+- Structured screens to support a step by step problem submission process
 
-!!!Put phase II Executive Summary here!!!
+Improvements:
+
+- Streamlined dashboard for faster access to core features
+- Clearer categorization of problem types to reduce user confusion
+- Improved visibility of important actions
+- More consistent layout across all screens
+
+Focus:
+
+- Transparency in user actions and system responses
+- Reduced cognitive load through cleaner layouts.
+- Faster task completion with fewer clicks and clearer pathways
+
+Outcome:
+
+- A more refined user interface
+- Wireframes that serve as a base for prototyping
+- Stronger alignment between user needs and system design
 
 [Full phase II report](phaseII/)
 
