@@ -23,6 +23,6 @@ Displays different categories of problems the user can choose from.
 
 ## Credential Input 
 
-Allows users to enter required login details like username and password.
+Lets users enter in their required information.
 
 <img width="219" height="477" alt="image" src="https://github.com/user-attachments/assets/2b483895-55db-43c8-8c15-c39040171ce1" />
