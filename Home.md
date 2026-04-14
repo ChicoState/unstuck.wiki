@@ -55,6 +55,18 @@ Initial Design:
 
 **Executive Summary**
 
+Interaction Refinement:
+
+- Focused on simplifying user flows based on Phase I findings
+- Reduced problems navigating key tasks such as login, problem submission, and navigation
+- Prioritized clarity, user control, and minimizing unnecessary steps
+
+Wireframe Development:
+
+- Created wireframes to visualize improved layouts
+- Emphasized intuitive navigation and consistent design patterns
+- Structured screens to support a clear, step-by-step problem submission process
+
 !!!Put phase II Executive Summary here!!!
 
 [Full phase II report](phaseII/)
