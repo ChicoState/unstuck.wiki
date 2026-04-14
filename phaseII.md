@@ -2,7 +2,11 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+    In this phase, we focused on refining the interaction design of our application and developing wire frames to reflect user workflows. The primary goal of Phase II was to improve the usability and clarity of the user interface based on what our team learned from previous research. The team focused on improving certain parts of the app that caused users the most trouble. We also focused on improving design features.
+
+    To achieve this, our team conducted cognitive walkthroughs using defined user scenarios and personas to evaluate how new users would interact with the application step-by-step. In addition, we gathered undergraduate software engineering students during a demonstration of the application, and posed them certain questions. This feedback provided insight into real user design problems and what the user might expect.
+ 
+    Based on these findings, we refined the flow and created updated wireframes to represent new layouts that would conform to user expectations. These wireframes show how users move between key pages such as login, home, and question screens. They serve as a foundation for future UI development and usability improvements.
 
 ## Methods
 
