@@ -1,4 +1,4 @@
-## The login and home page 
+## Login and home page 
 
 Allows the users to login and go to the dashboard
 
