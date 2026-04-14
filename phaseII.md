@@ -10,7 +10,7 @@ Based on these findings, we refined the flow and created updated wireframes to r
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+In the 2nd phase, we used the cognitive walkthrough as our research method. Our current set of our wireframes, along with the progress of scenarios developed in Phase 1, we were able to post our wireframes for other UX users criticisms. There were different UX evaluators for each team that volunteered to evaluate one of our related scenarios. These UX evaluators were tasked with listing each step that the persona would take to complete each task that was given in the scenarios using the information and the actions that were detailed in the wireframes. For each step for the cognitive walkthrough, the UX evaluators had to answer two questions: What does the user do at this step? And, If the user does something correct, will the user know that they did the right thing and were able to make progress? The UX evaluators were able to submit their list of steps and answers to both of the questions for each of the steps for the Unstuck team to review.
 
 ## Findings
 
