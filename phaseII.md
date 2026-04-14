@@ -18,7 +18,9 @@ Based on these findings, we refined the flow and created updated wireframes to r
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+The findings from our evaluation highlight key usability problems and places for improving the user experience. Users benefit from clear navigation and immediate feedback when interacting with the system. Difficulties observed during navigating the program suggest a need for better designed workflows and highlighting certain visual elements.
+
+Based on this we recommend simplifying the navigation structure and providing clearer feedback during user actions such as login and submission. Also we should enhance consistency and reduce unnecessary steps. The recommendations should guide future design to better support user needs and improve their experience. 
 
 ## Caveats
 
