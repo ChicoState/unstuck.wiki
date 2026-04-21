@@ -25,3 +25,9 @@ Based on this we recommend simplifying the navigation structure and providing cl
 ## Caveats
 
 This research method, Cognitive Walkthrough, was not performed by professionals, but by other UX students who did not have experience in performing walkthroughs. At the time that the Cognitive Walkthrough, the set of our wireframe was done with could have been a complete set, they were missing some dialogue and overall could have been improved than they were.
+
+## Executive Summary
+
+While users were ultimately able to complete the tasks, main issues were related to navigation clarity, feedback and task flow. Missing features such as navigation controls and question priority, helped cause some of the confusion. 
+
+These findings highlighted the need for a clearer navigation, feedback improvements as well as greater design consistnecy. Improvement in this areas will help create a more positive and friendly user experience.
