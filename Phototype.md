@@ -1,1 +1,3 @@
-https://www.figma.com/proto/zrfB52WnCspSrZa6Rgsb2N/Prototype?node-id=2012-2&starting-point-node-id=2012%3A2
+
+<img width="4587" height="4348" alt="Prototype" src="https://github.com/user-attachments/assets/90401a4c-8f27-4184-94b0-92c708093c51" />
+
