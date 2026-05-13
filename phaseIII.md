@@ -12,6 +12,12 @@ For the Unstuck Pilot Test, each participant was asked to complete certain tasks
 
 Before the Pilot Test began, users were supposed to read the Informed Consent Form and asked to sign the form to ensure that the users understood the study and the risks, and were willing to be able to participate. Next, the test would have been followed by the Protocol outline for our test. First, our introduction was read and questions were asked to gather some background information of the user. These questions were aimed to gather some information about the experience that the users might of had with similar apps, and to what scale this app would help other users manage their car. After their responses were recorded, the script initiated the tests. For the tasks that the users were asked to complete, the primary goal of the task was to test the efficiency of the Unstuck app against a competitor. 
 
+With our app displayed on a laptop, the moderator had to read the instructions for Task 1, then ask the participant to complete the task whenever they are ready. Once the participant began to interact with the app, the moderator started a timer. During the interaction, the moderator took notes on the actions that the participant was doing during completing the task, the moderator stops and records the specific notes, and makes a note on what the participant was thinking during the task that the participant was doing. Once the moderator recorded the result, then they will be able to go to the next task and repeat the same process until the moderator was able to complete each task.
+
+Once all tasks were complete and all information from each task has been recorded, the moderator begins to debrief the participant. The debrief aimed to gather feedback from the participant about their experience in using the app. The moderator asks the participant questions about each feature that they liked or dislike on the app, as well as which feature they preferred on the app. The moderator records each participant's responses, then thanks to the participants, the Pilot Test concludes. 
+
+After the Pilot Test is finished, the moderators record the data that they collected, without any identifying information, into a data spreadsheet for reference and analysis later on.
+
 
 ## Findings
 
