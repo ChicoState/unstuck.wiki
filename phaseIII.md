@@ -21,11 +21,15 @@ After the Pilot Test is finished, the moderators record the data that they colle
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+Participants shared the likelyhood of a simple and clean designs over a saturated GUI, with other competitorsn the user found Unstuck to be easier to use. The pilot showed that most participants were able to complete the tasks withouth external assistance, proving the app Unstuck to be easy to understand.
+
+However, participants ran into difficulties when finding cartain navigation options or understanding the objective behind the buttons and lavels. Tasks that required the transition trhough multiple screens, showed the level of complication that a new user can encounter.
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+Unstuck was proven to have a strong foundation that made to provide a simple way to request assitance to the user's particular issue. The ease of the GUI, the clarity and ease of navigation was a valuable aspect for the user.
+
+Furutre improvemnets are to be done, while user where "happy" with the GUI the amount of steps need it to complete a task, could be reduced of defined in a more proficient way, tutorials or instructions could aid in this area of improvement as the user gets more comfortable with the app.
 
 ## Caveats
 
