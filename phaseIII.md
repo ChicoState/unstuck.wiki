@@ -21,16 +21,16 @@ After the Pilot Test is finished, the moderators record the data that they colle
 
 ## Findings
 
-Participants shared the likelyhood of a simple and clean designs over a saturated GUI, with other competitorsn the user found Unstuck to be easier to use. The pilot showed that most participants were able to complete the tasks withouth external assistance, proving the app Unstuck to be easy to understand.
+Participants shared the likely-hood of a simple and clean designs over a saturated GUI, with other competitors the user found Unstuck to be easier to use. The pilot showed that most participants were able to complete the tasks without external assistance, proving the app Unstuck to be easy to understand.
 
-However, participants ran into difficulties when finding cartain navigation options or understanding the objective behind the buttons and lavels. Tasks that required the transition trhough multiple screens, showed the level of complication that a new user can encounter.
+However, participants ran into difficulties when finding certain navigation options or understanding the objective behind the buttons and levels. Tasks that required the transition through multiple screens, showed the level of complication that a new user can encounter.
 
 ## Conclusions
 
-Unstuck was proven to have a strong foundation that made to provide a simple way to request assitance to the user's particular issue. The ease of the GUI, the clarity and ease of navigation was a valuable aspect for the user.
+Unstuck was proven to have a strong foundation that made to provide a simple way to request assistance to the user's particular issue. The ease of the GUI, the clarity and ease of navigation was a valuable aspect for the user.
 
-Furutre improvemnets are to be done, while user where "happy" with the GUI the amount of steps need it to complete a task, could be reduced of defined in a more proficient way, tutorials or instructions could aid in this area of improvement as the user gets more comfortable with the app.
+Future improvements are to be done, while user where "happy" with the GUI the amount of steps need it to complete a task, could be reduced of defined in a more proficient way, tutorials or instructions could aid in this area of improvement as the user gets more comfortable with the app.
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+The most significant Caveat to the sprint was our participation selection. The Unstuck team was limited with the participants, as well as the participants that were selected for doing our Pilot Test. The UX team was also inexperienced in moderating the Pilot Tests, which was contributed to how our study went.
