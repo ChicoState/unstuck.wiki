@@ -94,7 +94,7 @@ Outcome:
 
 * The Unstuck **Prototype** app allows for users to be able to look at our app.
 * The **Pilot Test** was conducted and the feedback from **users** were recorded.
-    - Data was collected during our **Pilot Test**
+    - Qualitative and Quantitative Data was collected during our **Pilot Test**
     - The Data revealed that our Unstuck app had some improvements that our competitors didn't have
 * The Unstuck app was well received by other users, but the users want more aspects on some pages for our app.
 
