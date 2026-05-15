@@ -5,7 +5,7 @@ Unstuck is an app to let mechanics connect to other users in keeping track of re
 ## UX Team Members
 
 * **[Kyle Mullen](https://github.com/ChicoState/ux-KyleMullen123/tree/main)** - Phase 1 Methods summary and Findings Summary, Phase 2 Methods, Findings, and Caveats summary, Analysis and evaluations, Phase 1 and 2 wireframes | Phase 3: Introduction, Methods, and Caveats, Prototype's page, Phase 3 Executive Summary
-* **[Nhat Anh Nguyen](https://github.com/ChicoState/ux-usuaOSilver/tree/main)** - Phase 1 Executive Summary & Intro & Findings, wireframes, main userflow
+* **[Nhat Anh Nguyen](https://github.com/ChicoState/ux-usuaOSilver/tree/main)** - Phase 1 Executive Summary & Intro & Findings, wireframes, main userflow | Phase 3: Evidence & Executive
 * **[Lucas Cameron](https://github.com/ChicoState/ux-lucascameron600)** - Phase 1: Personas and Scenarios, Wireframes, Evaluations | Phase 2: Intro, Conclusion, Wireframes Page
 * **[Hector A.A](https://github.com/ChicoState/ux-Ek-Tor/tree/mian)** - Phase 1 Conclusions & Caveats, Analysis and Evaluations, Wireframes  | Phase 2: Executive Summary | Phase 3: Findings & Conclusions
 # User-Centered Design Artifacts
