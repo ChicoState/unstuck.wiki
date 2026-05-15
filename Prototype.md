@@ -1,1 +1,1 @@
-[Prototype](https://www.figma.com/design/zrfB52WnCspSrZa6Rgsb2N/Prototype?node-id=0-1&p=f&t=JbCJFSZv74QRFc5S-0)
+[Prototype](https://www.figma.com/proto/zrfB52WnCspSrZa6Rgsb2N/Prototype?node-id=2012-3&t=UZPmqs9Dm83itg1d-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=2009%3A2&show-proto-sidebar=1)
