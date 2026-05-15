@@ -96,15 +96,15 @@ Outcome:
 **Pilot Test:**
 * A Pilot Test was conducted with real users to evaluate the prototype
 * Both qualitative and quantitative data were collected throughout the sessions
-* Findings revealed areas where Unstuck outperformed its competitor app
+* Findings revealed areas where Unstuck outperformed its competitor, particularly in simplicity and ease of initial navigation. However, tasks requiring multiple screen transitions exposed gaps in navigational clarity and button labeling that slowed task completion.
 
 **User Feedback:**
-* The app was well received overall, with users responding positively to its simplicity and clean design
-* Users identified opportunities for improvement, particularly around adding more content and functionality to certain pages
+* The app was well received overall, with users responding positively to its clean design and straightforward request submission flow
+* Users identified opportunities for improvement, particularly around adding clearer navigation cues, more descriptive button labels, and onboarding guidance for first-time users. Several participants expressed confusion when moving between screens, suggesting that visual feedback and progress indicators would reduce friction.
 
 **Outcome:**
 * Validated the prototype as a solid foundation for future development
-* Identified specific areas for refinement based on direct user feedback
-* Established a clearer picture of user needs to guide the next phase of design
+* Identified specific areas for refinement such as navigation structure, user feedback during task flows, and onboarding, based on direct user feedback
+* Established a clearer picture of user needs to guide the next phase of design, with a focus on reducing the number of steps required to complete core tasks
 
 [Full phase III report](phaseIII/)
