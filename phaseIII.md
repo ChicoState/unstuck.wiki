@@ -1,6 +1,6 @@
 ## Introduction
 
-Unstuck is an app to assist its users in trying to get car repairs when they request something, trying to get answers, allowing to let other users help you whenever you have a question, and creating requests within the app. In doings these things as a user, Unstuck will help reducing cost and cut down on spending on a car. The goal for this sprint was to conduct a Pilot Test and gain some insight from actual users. 
+Unstuck is an app designed to help users manage car repairs more affordably. It allows users to submit repair requests, ask questions, and receive help from other users within the app. The overall goal is to reduce the cost of car maintenance by connecting users with assistance they need. The focus of this sprint was to conduct a Pilot Test and gather insights from real users.
 
 ## Methods
 
@@ -30,11 +30,8 @@ Participants shared the likely-hood of a simple and clean designs over a saturat
 However, participants ran into difficulties when finding certain navigation options or understanding the objective behind the buttons and levels. Tasks that required the transition through multiple screens, showed the level of complication that a new user can encounter.
 
 ## Conclusions
-
-Unstuck was proven to have a strong foundation that made to provide a simple way to request assistance to the user's particular issue. The ease of the GUI, the clarity and ease of navigation was a valuable aspect for the user.
-
-Future improvements are to be done, while user where "happy" with the GUI the amount of steps need it to complete a task, could be reduced of defined in a more proficient way, tutorials or instructions could aid in this area of improvement as the user gets more comfortable with the app.
-
+Unstuck demonstrated a strong foundation, offering a straightforward way for users to request assistance with car-related issues. The simplicity of the interface and ease of navigation were consistently highlighted as strengths.
+That said, there is room for improvement. While users were generally satisfied with the design, the number of steps required to complete certain tasks could be reduced or streamlined. Adding tutorials or onboarding instructions could help new users get comfortable with the app more quickly.
 ## Caveats
 
 The most significant Caveat to the sprint was our participation selection. The Unstuck team was limited with the participants, as well as the participants that were selected for doing our Pilot Test. The UX team was also inexperienced in moderating the Pilot Tests, which was contributed to how our study went.
