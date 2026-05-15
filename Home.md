@@ -92,10 +92,19 @@ Outcome:
 
 **Executive Summary**
 
-* The Unstuck **Prototype** app allows for users to be able to look at our app.
-* The **Pilot Test** was conducted and the feedback from **users** were recorded.
-    - Qualitative and Quantitative Data was collected during our **Pilot Test**
-    - The Data revealed that our Unstuck app had some improvements that our competitors didn't have
-* The Unstuck app was well received by other users, but the users want more aspects on some pages for our app.
+
+**Pilot Test:**
+* A Pilot Test was conducted with real users to evaluate the prototype
+* Both qualitative and quantitative data were collected throughout the sessions
+* Findings revealed areas where Unstuck outperformed its competitor app
+
+**User Feedback:**
+* The app was well received overall, with users responding positively to its simplicity and clean design
+* Users identified opportunities for improvement, particularly around adding more content and functionality to certain pages
+
+**Outcome:**
+* Validated the prototype as a solid foundation for future development
+* Identified specific areas for refinement based on direct user feedback
+* Established a clearer picture of user needs to guide the next phase of design
 
 [Full phase III report](phaseIII/)
