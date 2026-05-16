@@ -39,3 +39,5 @@ That said, there is room for improvement. While users were generally satisfied w
 ## Caveats
 
 The most significant Caveat to the sprint was our participation selection. The Unstuck team was limited with the participants, as well as the participants that were selected for doing our Pilot Test. The UX team was also inexperienced in moderating the Pilot Tests, which was contributed to how our study went.
+
+Another caveat was that not all of our teams workflow was finished at the time of the moderation, so some users had trouble navigating the app based on that alone.
