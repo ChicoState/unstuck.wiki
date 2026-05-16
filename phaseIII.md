@@ -1,6 +1,7 @@
 ## Introduction
-
-Unstuck is an app designed to help users manage car repairs more affordably. It allows users to submit repair requests, ask questions, and receive help from other users within the app. The overall goal is to reduce the cost of car maintenance by connecting users with assistance they need. The focus of this sprint was to conduct a Pilot Test and gather insights from real users.
+In this phase, our team focused on conducting a Pilot Test to see how real users would interact with the Unstuck app. The main goal of Phase III was to test the app with actual users and gather feedback on their experience. We wanted to see what was working well and what still needed improvement.
+To do this, we had participants complete tasks in the app such as submitting repair requests and asking questions. Afterwards, we asked them questions about their experience to get a better understanding of any issues they ran into.
+Using this feedback, we were able to gain useful insights into how users interact with Unstuck and what changes could help improve the overall experience going forward.
 
 ## Methods
 
